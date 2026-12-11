@@ -1,0 +1,183 @@
+{
+  "scope": "target_checks_only",
+  "semantic_verdict": "not_determined",
+  "preflight": {
+    "ready_for_target_checks": true,
+    "issues": [],
+    "head": "065974e15d02d8b8234ded65f8aa09aefe94157b",
+    "git_status": "",
+    "toolchain_file": "leanprover/lean4:v4.34.1",
+    "file_sha256": {
+      "JSP000385/Erdos473.lean": "42d5238dbf10492e203e7af61d3247f5203737292a568ed7114c8105bd2601c3",
+      "lake-manifest.json": "cb54755ed6ab277694b78896ae8f23cd2b4d0637832a3430703f7bd8dd57e496",
+      "lakefile.lean": null,
+      "lakefile.toml": "4983ca608800124db039daf0acbc52cad866cacf5666acf8a8398b2f6a259797",
+      "lean-toolchain": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b"
+    },
+    "manual_preconditions": [
+      "isolation and resource limits established",
+      "clean source build and trusted cache provenance recorded",
+      "actual dependency SHAs match fixed evidence",
+      "tool binaries are trusted and match the pinned toolchain",
+      "all untracked inputs and module/source mappings reviewed"
+    ],
+    "checker_compatibility": "not_probed; inspect pinned checker separately"
+  },
+  "commands": [
+    {
+      "argv": [
+        "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "--version"
+      ],
+      "cwd": "/tmp/opencode/verify-000385/checkout",
+      "log": "/tmp/opencode/verify-000385/check-01/version-0.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 0.12,
+      "log_sha256": "36526a338068c343bedff5daa38fec328b4f722df1e8f0b5d026d4f0f908f3a3"
+    },
+    {
+      "argv": [
+        "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "env",
+        "lean",
+        "--version"
+      ],
+      "cwd": "/tmp/opencode/verify-000385/checkout",
+      "log": "/tmp/opencode/verify-000385/check-01/version-1.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 1.522,
+      "log_sha256": "355a9a028f81641782d75d6e6b58dec70f29d2f61238a9e271690259d9bf5680"
+    },
+    {
+      "argv": [
+        "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "build",
+        "+JSP000385.Erdos473"
+      ],
+      "cwd": "/tmp/opencode/verify-000385/checkout",
+      "log": "/tmp/opencode/verify-000385/check-01/0000-0.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 2.378,
+      "log_sha256": "b2ac2e7f60086558fa298ebccc3aba245081d65c2a533f563c7adf668f9f923f"
+    },
+    {
+      "argv": [
+        "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "env",
+        "lean",
+        "/tmp/opencode/verify-000385/checkout/JSP000385/Erdos473.lean"
+      ],
+      "cwd": "/tmp/opencode/verify-000385/checkout",
+      "log": "/tmp/opencode/verify-000385/check-01/0000-1.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 8.146,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "env",
+        "lean",
+        "/tmp/opencode/verify-000385/check-01/Audit0000.lean"
+      ],
+      "cwd": "/tmp/opencode/verify-000385/checkout",
+      "log": "/tmp/opencode/verify-000385/check-01/0000-2.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 7.747,
+      "log_sha256": "c9c891e3e668823923360b5679c763c0eceb48e1fa6ddbd297ccfe915f401fcb"
+    }
+  ],
+  "targets": [
+    {
+      "id": "erdos_473",
+      "declaration": "JSP000385.erdos_473",
+      "audit_file": "/tmp/opencode/verify-000385/check-01/Audit0000.lean",
+      "audit_sha256": "9bb026f1b9f8cce0ba5ac31b2e5558152a47c2d4620cc8f9799a492c708d1cdd",
+      "status": "standard_axioms_only",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "commands": [
+        {
+          "argv": [
+            "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+            "build",
+            "+JSP000385.Erdos473"
+          ],
+          "cwd": "/tmp/opencode/verify-000385/checkout",
+          "log": "/tmp/opencode/verify-000385/check-01/0000-0.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 2.378,
+          "log_sha256": "b2ac2e7f60086558fa298ebccc3aba245081d65c2a533f563c7adf668f9f923f"
+        },
+        {
+          "argv": [
+            "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+            "env",
+            "lean",
+            "/tmp/opencode/verify-000385/checkout/JSP000385/Erdos473.lean"
+          ],
+          "cwd": "/tmp/opencode/verify-000385/checkout",
+          "log": "/tmp/opencode/verify-000385/check-01/0000-1.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 8.146,
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+            "env",
+            "lean",
+            "/tmp/opencode/verify-000385/check-01/Audit0000.lean"
+          ],
+          "cwd": "/tmp/opencode/verify-000385/checkout",
+          "log": "/tmp/opencode/verify-000385/check-01/0000-2.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 7.747,
+          "log_sha256": "c9c891e3e668823923360b5679c763c0eceb48e1fa6ddbd297ccfe915f401fcb"
+        }
+      ]
+    }
+  ],
+  "mechanical_status": "standard_axioms_only",
+  "tool_versions": [
+    "Lake version 5.0.0-src+5045d00 (Lean version 4.34.1)\n",
+    "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)\n"
+  ],
+  "after": {
+    "ready_for_target_checks": true,
+    "issues": [],
+    "head": "065974e15d02d8b8234ded65f8aa09aefe94157b",
+    "git_status": "",
+    "toolchain_file": "leanprover/lean4:v4.34.1",
+    "file_sha256": {
+      "JSP000385/Erdos473.lean": "42d5238dbf10492e203e7af61d3247f5203737292a568ed7114c8105bd2601c3",
+      "lake-manifest.json": "cb54755ed6ab277694b78896ae8f23cd2b4d0637832a3430703f7bd8dd57e496",
+      "lakefile.lean": null,
+      "lakefile.toml": "4983ca608800124db039daf0acbc52cad866cacf5666acf8a8398b2f6a259797",
+      "lean-toolchain": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b"
+    },
+    "manual_preconditions": [
+      "isolation and resource limits established",
+      "clean source build and trusted cache provenance recorded",
+      "actual dependency SHAs match fixed evidence",
+      "tool binaries are trusted and match the pinned toolchain",
+      "all untracked inputs and module/source mappings reviewed"
+    ],
+    "checker_compatibility": "not_probed; inspect pinned checker separately"
+  },
+  "inputs_stable": true,
+  "manifest_sha256": "62f02d4a64efd044016bf82800bddbd9bea20b24e9dbe2c9a7720ce3025d86c4",
+  "script_sha256": "5db45dddcb4d588bc27e7c7161fbca5cedaa3e73e1c40843d21f5a214323cd07",
+  "exit_code": 0
+}

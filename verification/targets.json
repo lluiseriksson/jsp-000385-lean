@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "project": {
+    "root": "/tmp/opencode/verify-000385/checkout",
+    "repository": "https://github.com/lluiseriksson/jsp-000385-lean",
+    "commit": "065974e15d02d8b8234ded65f8aa09aefe94157b",
+    "toolchain": "leanprover/lean4:v4.34.1"
+  },
+  "problems": [
+    {
+      "id": "JSP-000385",
+      "source": "https://www.erdosproblems.com/473",
+      "requirements": [
+        {
+          "id": "erdos_473",
+          "description": "There exists a permutation a : N equiv N+ of the positive integers such that a(n) + a(n + 1) is prime for every n in N.",
+          "targets": [
+            "erdos_473"
+          ],
+          "coverage": "full",
+          "evidence": "Verified against P. Erdos and R. L. Graham (1980), Old and new problems and results in combinatorial number theory, p. 94, problems/catalog-0301-0400.md#JSP-000385, and FormalConjectures/ErdosProblems/473.lean. Proved in JSP000385/Erdos473.lean."
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "erdos_473",
+      "problem": "JSP-000385",
+      "role": "theorem",
+      "module": "JSP000385.Erdos473",
+      "source": "JSP000385/Erdos473.lean",
+      "declaration": "JSP000385.erdos_473"
+    }
+  ]
+}
