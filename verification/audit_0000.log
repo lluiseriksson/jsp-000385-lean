@@ -1,0 +1,45 @@
+JSP000385.erdos_473 : @Exists.{1} (Equiv.{1, 1} Nat PNat) fun (a : Equiv.{1, 1} Nat PNat) =>
+  ∀ (n : Nat),
+    Nat.Prime
+      (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+        (PNat.val
+          (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} Nat PNat) Nat (fun (x : Nat) => PNat)
+            (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} Nat PNat) Nat PNat (@Equiv.instEquivLike.{1, 1} Nat PNat)) a
+            n))
+        (PNat.val
+          (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} Nat PNat) Nat (fun (x : Nat) => PNat)
+            (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} Nat PNat) Nat PNat (@Equiv.instEquivLike.{1, 1} Nat PNat)) a
+            (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+              (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))))
+theorem JSP000385.erdos_473 : @Exists.{1} (Equiv.{1, 1} Nat PNat) fun (a : Equiv.{1, 1} Nat PNat) =>
+  ∀ (n : Nat),
+    Nat.Prime
+      (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+        (PNat.val
+          (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} Nat PNat) Nat (fun (x : Nat) => PNat)
+            (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} Nat PNat) Nat PNat (@Equiv.instEquivLike.{1, 1} Nat PNat)) a
+            n))
+        (PNat.val
+          (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} Nat PNat) Nat (fun (x : Nat) => PNat)
+            (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} Nat PNat) Nat PNat (@Equiv.instEquivLike.{1, 1} Nat PNat)) a
+            (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+              (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))) :=
+@Exists.intro.{1} (Equiv.{1, 1} Nat PNat)
+  (fun (a : Equiv.{1, 1} Nat PNat) =>
+    ∀ (n : Nat),
+      Nat.Prime
+        (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+          (PNat.val
+            (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} Nat PNat) Nat (fun (x : Nat) => PNat)
+              (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} Nat PNat) Nat PNat (@Equiv.instEquivLike.{1, 1} Nat PNat)) a
+              n))
+          (PNat.val
+            (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} Nat PNat) Nat (fun (x : Nat) => PNat)
+              (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} Nat PNat) Nat PNat (@Equiv.instEquivLike.{1, 1} Nat PNat)) a
+              (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+                (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))))
+  (@Equiv.ofBijective.{1, 1} Nat PNat JSP000385.rayVal
+    (@And.intro (@Function.Injective.{1, 1} Nat PNat JSP000385.rayVal)
+      (@Function.Surjective.{1, 1} Nat PNat JSP000385.rayVal) JSP000385.rayVal_injective JSP000385.rayVal_surjective))
+  JSP000385.rayVal_adj_prime
+'JSP000385.erdos_473' depends on axioms: [propext, Classical.choice, Quot.sound]
