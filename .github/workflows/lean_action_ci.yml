@@ -1,0 +1,33 @@
+name: Lean CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install elan
+        run: |
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+
+      - name: Fetch Mathlib cache
+        run: lake exe cache get
+
+      - name: Build JSP000385
+        run: lake build
+
+      - name: Audit axioms
+        run: |
+          cat <<'EOF' > /tmp/check_axioms.lean
+          import JSP000385
+          #check @JSP000385.erdos_473
+          #print axioms JSP000385.erdos_473
+          EOF
+          lake env lean /tmp/check_axioms.lean

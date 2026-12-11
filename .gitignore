@@ -1,0 +1,7 @@
+/.lake
+/build
+/_tmp_awards
+*.olean
+*.ilean
+*.trace
+*.log
